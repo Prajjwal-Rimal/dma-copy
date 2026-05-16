@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Student Application</string>
+    <string name="quiz1">Activity and Intents</string>
+    <string name="quiz2">Jetpack Compose</string>
+    <string name="quiz3">Kotlin</string>
+    <string name="quiz4">Viewmodel</string>
+    <string name="quiz5">Planes</string>
+    <string name="quiz6">Trains</string>
+    <string name="quizes_placeholder_1">Available Quizes</string>
+</resources>

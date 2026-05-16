@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "questionText": "What is the primary function of a locomotive?",
+      "options": ["Carry passengers", "Provide power to move the train", "Control signals", "Store cargo"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "What do trains run on?",
+      "options": ["Roads", "Tracks (rails)", "Water", "Airways"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "What is a carriage (or coach) used for?",
+      "options": ["Generating power", "Carrying passengers or goods", "Controlling speed", "Fuel storage"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Which type of train is designed to carry goods?",
+      "options": ["Passenger train", "Bullet train", "Freight train", "Metro train"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "What is the role of railway tracks?",
+      "options": ["Provide fuel", "Guide and support the train", "Control speed", "Store cargo"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "What is a metro train primarily used for?",
+      "options": ["Long-distance travel", "Urban transportation", "Cargo transport", "Tourism only"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "What powers an electric train?",
+      "options": ["Coal", "Diesel", "Electricity from overhead lines or rails", "Steam"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "What is a bullet train known for?",
+      "options": ["Carrying heavy cargo", "High-speed travel", "Running on water", "Being manually operated"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "What is the function of train signals?",
+      "options": ["Decorate tracks", "Control and manage train movement", "Provide fuel", "Increase speed"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "What is a platform at a train station used for?",
+      "options": ["Parking trains", "Boarding and alighting passengers", "Fuel storage", "Repair work"],
+      "correctAnswerIndex": 1
+    }
+  ]
+}

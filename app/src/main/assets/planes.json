@@ -1,0 +1,54 @@
+{
+  "questions": [
+    {
+      "questionText": "What is the primary force that allows an airplane to fly?",
+      "options": ["Drag", "Lift", "Weight", "Friction"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Which part of an airplane generates most of the lift?",
+      "options": ["Fuselage", "Wing", "Tail", "Engine"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "What does the term 'thrust' refer to?",
+      "options": ["Upward force", "Forward force produced by engines", "Resistance force", "Downward pull"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Which control surface is responsible for roll?",
+      "options": ["Rudder", "Elevator", "Ailerons", "Flaps"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "What is the function of the rudder?",
+      "options": ["Control pitch", "Control yaw", "Control lift", "Control speed"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "What does the fuselage of an airplane contain?",
+      "options": ["Only fuel", "Passengers and cargo", "Only engines", "Only wings"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Which part of the airplane helps control pitch?",
+      "options": ["Ailerons", "Elevator", "Rudder", "Landing gear"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "What is drag in aviation?",
+      "options": ["Forward movement", "Air resistance", "Upward lift", "Engine power"],
+      "correctAnswerIndex": 1
+    },
+    {
+      "questionText": "Why are flaps used during takeoff and landing?",
+      "options": ["To increase speed", "To reduce noise", "To increase lift at low speeds", "To save fuel"],
+      "correctAnswerIndex": 2
+    },
+    {
+      "questionText": "Where do pilots control the airplane from?",
+      "options": ["Cabin", "Cockpit", "Wing", "Tail"],
+      "correctAnswerIndex": 1
+    }
+  ]
+}
